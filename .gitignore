@@ -1,0 +1,19 @@
+# สภาพแวดล้อม Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# ไฟล์ระบบปฏิบัติการ
+.DS_Store
+Thumbs.db
+
+# โฟลเดอร์ข้อมูล (ป้องกันการอัปโหลดไฟล์ CSV ขนาดใหญ่ขึ้น Git)
+data/raw/
+data/processed/
+*.csv
+
+# ไฟล์เก็บความลับ (ถ้ามี)
+.env
